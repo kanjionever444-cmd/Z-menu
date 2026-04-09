@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Z-TOOLS · Koleksi Baru</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #0a0f1e, #0a1a2a);
+            font-family: 'Segoe UI', 'Poppins', sans-serif;
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            color: #00ff88;
+            text-shadow: 0 0 10px #00ff88;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 28px;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+        .sub {
+            color: #aaa;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .tool-card {
+            background: rgba(26, 26, 46, 0.95);
+            border-radius: 24px;
+            padding: 30px 20px;
+            text-align: center;
+            border: 1px solid #2c3e3e;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .tool-card:hover {
+            border-color: #00ff88;
+            transform: translateY(-8px);
+            box-shadow: 0 0 30px rgba(0,255,136,0.2);
+        }
+        .tool-icon {
+            font-size: 64px;
+            margin-bottom: 16px;
+        }
+        .tool-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #00ff88;
+            margin-bottom: 10px;
+        }
+        .tool-desc {
+            font-size: 13px;
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+        .tool-link {
+            display: inline-block;
+            background: #00ff88;
+            color: #000;
+            padding: 10px 24px;
+            border-radius: 40px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        .tool-link:hover {
+            background: #00dd77;
+            transform: scale(1.02);
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #666;
+            font-size: 12px;
+            border-top: 1px solid #2c3e3e;
+        }
+        @media (max-width: 700px) {
+            .tools-grid { grid-template-columns: 1fr; }
+            .logo { font-size: 36px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="logo">🔧 Z-TOOLS</div>
+        <h1>Koleksi Tools Baru</h1>
+        <div class="sub">6 tools terbaru karya saya</div>
+    </div>
+
+    <div class="tools-grid">
+        <!-- 1. Z-Vault Video -->
+        <div class="tool-card">
+            <div class="tool-icon">🎬</div>
+            <div class="tool-name">Z-Vault Video</div>
+            <div class="tool-desc">Simpan & koleksi video favorit</div>
+            <a href="https://z-vault-vidio.netlify.app/" class="tool-link" target="_blank">🔓 Buka</a>
+        </div>
+
+        <!-- 2. Z-Password Penyimpan -->
+        <div class="tool-card">
+            <div class="tool-icon">🔐</div>
+            <div class="tool-name">Z-Password</div>
+            <div class="tool-desc">Manajer password aman</div>
+            <a href="https://z-password-penyimpan.netlify.app/" class="tool-link" target="_blank">🔓 Buka</a>
+        </div>
+
+        <!-- 3. Z-Lukis -->
+        <div class="tool-card">
+            <div class="tool-icon">🎨</div>
+            <div class="tool-name">Z-Lukis</div>
+            <div class="tool-desc">Whiteboard untuk menggambar</div>
+            <a href="https://z-lukis.netlify.app/" class="tool-link" target="_blank">🔓 Buka</a>
+        </div>
+
+        <!-- 4. Z-Keuangan -->
+        <div class="tool-card">
+            <div class="tool-icon">💰</div>
+            <div class="tool-name">Z-Keuangan</div>
+            <div class="tool-desc">Catatan pemasukan & pengeluaran</div>
+            <a href="https://z-keuangan.netlify.app/" class="tool-link" target="_blank">🔓 Buka</a>
+        </div>
+
+        <!-- 5. Z-Game Simpel -->
+        <div class="tool-card">
+            <div class="tool-icon">🎮</div>
+            <div class="tool-name">Z-Game Simpel</div>
+            <div class="tool-desc">Game sederhana buat santai</div>
+            <a href="https://z-game-simpel.netlify.app/" class="tool-link" target="_blank">🔓 Buka</a>
+        </div>
+
+        <!-- 6. Z-Vault File -->
+        <div class="tool-card">
+            <div class="tool-icon">📁</div>
+            <div class="tool-name">Z-Vault File</div>
+            <div class="tool-desc">Simpan file & dokumen</div>
+            <a href="https://z-vault-file.netlify.app/" class="tool-link" target="_blank">🔓 Buka</a>
+        </div>
+    </div>
+
+    <footer>
+        🛠️ Tools ini gratis | Data tersimpan di browser lo sendiri
+    </footer>
+</div>
+</body>
+</html>
